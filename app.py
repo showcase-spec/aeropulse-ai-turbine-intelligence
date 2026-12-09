@@ -499,8 +499,7 @@ with gr.Blocks(title="AeroPulse AI — Wind Turbine Intelligence") as demo:
                 with gr.Column(scale=8, elem_classes=["panel-card"]):
                     chatbot_ui = gr.Chatbot(
                         label="Turbine RAG Assistant (Grounded in Workbook & Analytics)",
-                        type="messages",
-                        height=400,
+                        height=400
                     )
                     with gr.Row():
                         chat_input = gr.Textbox(
