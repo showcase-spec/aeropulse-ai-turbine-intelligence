@@ -1,0 +1,8 @@
+gradio>=5.0.0
+pandas>=2.1.0
+numpy>=1.26.0
+openpyxl>=3.1.2
+scikit-learn>=1.4.0
+plotly>=5.22.0
+requests>=2.31.0
+python-dotenv>=1.0.1
